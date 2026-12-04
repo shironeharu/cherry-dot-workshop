@@ -6,6 +6,12 @@
       "name": "관리자",
       "blocked": false,
       "expires": ""
+    },
+    {
+      "id": "CHERRY-D62A0580-64526BC5-6B01AEAE-938E7E6B",
+      "name": "체리",
+      "blocked": false,
+      "expires": ""
     }
   ]
 }
