@@ -14,6 +14,12 @@
       "expires": ""
     },
     {
+      "id": "CHERRY-95CE049F-2924DED2-EA2D7AE1-0B0F7B64",
+      "name": "로드",
+      "blocked": false,
+      "expires": ""
+    },
+    {
       "id": "CHERRY-D62A0580-64526BC5-6B01AEAE-938E7E6B",
       "name": "체리",
       "blocked": false,
